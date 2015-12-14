@@ -44,4 +44,20 @@ This secret hash prevents unauthorized users for abusing your configuration. The
 - Type: `array`
 - Required: Yes
 
-This is an array of key => values which hold the information to synchronize. You can add more fields to this array than are being used in the [[sync configuration|sync config]], in that case the extra field will simply be ignored.
+This is an array of key => values which hold the information to synchronize. You can add more fields to this array than are being used in the [[sync configuration|sync config]], in that case the extra fields will simply be ignored.
+
+## [Response codes](https://github.com/ColdTrick/ws_pack/wiki/Response-codes)
+
+### Success result
+
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<elgg>
+	<status type="integer">0</status>
+	<result type="string">Profile sync completed</result>
+</elgg>
+```
+
+### Error codes
+
+Currently only the [default error codes](https://github.com/ColdTrick/ws_pack/wiki/Response-codes#default-error-codes) will be returned.
