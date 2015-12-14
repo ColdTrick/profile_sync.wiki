@@ -25,7 +25,7 @@ Please read the Elgg documentation on how to use the [REST API](http://learn.elg
 - Requires API authentication: Yes
 - Requires user authentication: No
 
-In order to get an API token you can have a look at the [ws_pack](https://github.com/ColdTrick/ws_pack) plugin and specificly the [get_api_keys](https://github.com/ColdTrick/ws_pack/wiki/Get-api-keys) call.
+In order to get an API token you can have a look at the [ws_pack](https://github.com/ColdTrick/ws_pack) plugin and specifically the [get_api_keys](https://github.com/ColdTrick/ws_pack/wiki/Get-api-keys) call.
 
 ### Parameters
 #### sync_config_id
